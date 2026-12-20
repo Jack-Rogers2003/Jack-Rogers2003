@@ -11,7 +11,7 @@ Outside of work, I enjoy building a variety of personal projects, experimenting 
 - **[gbjit](https://github.com/Jack-Rogers2003/gbjit)**: Game Boy emulator in Python whose core compiles to native code with numba. Passes the Blargg CPU tests, runs 12-16x real-time, and has a REST API, Docker and CI.
 - **[mapbox-bbox-grid](https://github.com/Jack-Rogers2003/mapbox-bbox-grid)**: TypeScript library on npm that draws GeoJSON grids on Mapbox maps. [Live demo](https://jack-rogers2003.github.io/mapbox-bbox-grid/)
 - **[pokemon-card-tracker](https://github.com/Jack-Rogers2003/pokemon-card-tracker)**: Pokémon card collection tracker with a React frontend and FastAPI backend, plus Docker and Kubernetes setups.
-- **[BiteReal](https://github.com/Jack-Rogers2003/BiteReal)**: Social food diary Android app built with Jetpack Compose, Firebase and Kotlin.
+- **[BiteReal](https://github.com/Jack-Rogers2003/BiteReal)**: Social food diary Android app built with Jetpack Compose, Firebase and Kotlin. [Download the latest APK](https://github.com/Jack-Rogers2003/BiteReal/releases/latest/download/app-release.apk)
 
 ## Stack
 
