@@ -1,6 +1,10 @@
-# Hi, I'm Jack
+# Hi, I'm Jack 👋
 
-Software engineer in the UK, I'm a full stack developer working professionally on integrations for a path finding system and it's web web, and personally on a variety of projects you can find below.
+I'm a UK-based full-stack software engineer with a passion for building software and exploring new technologies.
+
+Professionally, I work on the web application and integrations for a pathfinding system, developing and maintaining the tools that allow users to interact with it and working with customers from a variety of backgrounds from aerospace to naval.
+
+Outside of work, I enjoy building a variety of personal projects, experimenting with new technologies, and turning ideas into working software. You can explore some of my projects below!
 
 ## Projects
 
